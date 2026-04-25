@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>🎂 para mi ciclista favorita</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<!-- INTRO / MENÚ -->
+<div id="intro">
+    <p class="texto">💜 Elige un recuerdo (cada recuerdo tiene algo distinto)💜</p>
+
+    <div id="menu">
+        <img src="WhatsApp Image 2026-04-24 at 6.13.38 PM.jpeg" onclick="cargar(1)">
+        <img src="WhatsApp Image 2026-04-24 at 6.13.37 PM.jpeg" onclick="cargar(2)">
+        <img src="WhatsApp Image 2026-04-24 at 5.56.30 PM.jpeg" onclick="cargar(3)">
+        <img src="WhatsApp Image 2026-04-24 at 5.55.39 PM.jpeg" onclick="cargar(4)">
+        <img src="WhatsApp Image 2026-04-24 at 5.51.22 PM.jpeg" onclick="cargar(5)">
+        <img src="WhatsApp Image 2026-04-24 at 5.49.35 PM.jpeg" onclick="cargar(6)">
+    </div>
+</div>
+
+<!-- CONTENIDO -->
+<main id="contenido" class="oculto">
+
+    <h1 id="titulo">🎉 ¡Feliz Cumpleaños! 🎉</h1>
+
+    <p id="mensaje" class="mensaje"></p>
+
+    <div id="galeria" class="galeria"></div>
+
+    <button onclick="volver()">⬅ Volver</button>
+
+</main>
+
+<script src="app.js" defer></script>
+</body>
+</html>
